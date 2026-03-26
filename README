@@ -1,0 +1,41 @@
+# Networking Home Lab
+
+## Overview
+This project documents my enterprise-style home lab built using Cisco hardware to simulate real-world networking environments. The lab focuses on VLAN segmentation, routing, and foundational network security.
+
+---
+
+## Objectives
+- Build a segmented network using VLANs
+- Configure inter-VLAN routing
+- Simulate real-world infrastructure
+- Apply basic network security concepts
+
+---
+
+## Hardware
+- Cisco ISR Router
+- Cisco Catalyst Switch
+
+---
+
+## Topology
+(To be added)
+
+---
+
+## Configurations
+(To be added)
+
+---
+
+## Key Concepts Demonstrated
+- VLAN segmentation
+- Trunking (802.1Q)
+- Inter-VLAN routing
+- Basic access control
+
+---
+
+## Lessons Learned
+(To be added)
